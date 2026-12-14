@@ -1,56 +1,78 @@
-<!--バッジ-->
-<p align="left">
+
+<!-- Header -->
+<h1 align="center">Hi there, I'm RUNE 👋</h1>
+
+<p align="center">
+  Student Engineer | Lua Learner
+</p>
+
+<!-- Badges -->
+<p align="center">
   <a href="https://github.com/RUNE0013">
-    <img height="20" src="https://komarev.com/ghpvc/?username=RUNE0013" />
+    <img src="https://komarev.com/ghpvc/?username=RUNE0013&style=flat-square&color=458588" alt="Profile Views" />
   </a>
-  <a href="https://github.com/RUNE0013">
-    <img height="20" src="https://img.shields.io/github/followers/RUNE0013?label=follow&logo=github&style=flat" />
+  <a href="https://github.com/RUNE0013?tab=followers">
+    <img src="https://img.shields.io/github/followers/RUNE0013?label=Followers&logo=github&style=flat-square&color=458588" alt="GitHub Followers" />
+  </a>
+  <a href="https://x.com/rune319">
+    <img src="https://img.shields.io/badge/X-@rune319-000000?style=flat-square&logo=x" alt="X" />
   </a>
 </p>
-<p align="left"> <a href="https://twitter.com/rune319" target="blank"><img src="https://img.shields.io/twitter/follow/rune319?logo=twitter&style=for-the-badge" alt="rune319" /></a> </p>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Hi there
+## 👨‍💻 About Me
 
-- I'm a RUNE
-- 🌱 I am a student engineer and I am studying lua.
-- 📫 How to reach me: [Discord - rune284]
-<br>
+- 🎓 Student Engineer
+- 📫 Discord: `rune284`
 
-## Stats
+## 🛠️ Tech Stack
 
-![streak](https://github-readme-streak-stats.herokuapp.com/?user=rune0013)
+### Languages
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RUNE0013&theme=gruvbox)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RUNE0013&theme=gruvbox)
-![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RUNE0013&theme=gruvbox)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=RUNE0013&theme=gruvbox)
-![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RUNE0013&theme=gruvbox&utcOffset=9)
+[![Languages](https://skillicons.dev/icons?i=lua,html)](https://skillicons.dev)
 
+### Frameworks & Platforms
 
-## Trophy
-![trophy](https://github-profile-trophy.vercel.app/?username=Keichan15&theme=gruvbox)
-
-## Language and Tools
-### Programming Languages
-[![Languages](https://skillicons.dev/icons?i=html,lua)](https://skillicons.dev)
-
-### Frameworks & Libraries
 [![Frameworks](https://skillicons.dev/icons?i=discordjs,ros,wordpress)](https://skillicons.dev)
 
-### Database & Cloud
+### Database & Infrastructure
+
 [![Infrastructure](https://skillicons.dev/icons?i=mysql,cloudflare)](https://skillicons.dev)
 
+### Development & Creative Tools
+
+[![Tools](https://skillicons.dev/icons?i=git,github,vscode,obsidian,pr)](https://skillicons.dev)
+
 ### Operating Systems
+
 [![OS](https://skillicons.dev/icons?i=apple,linux,windows)](https://skillicons.dev)
 
-### Development Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,vscode,obsidian)](https://skillicons.dev)
+## 📊 GitHub Analytics
 
-### Design & Creative
-[![Creative](https://skillicons.dev/icons?i=pr)](https://skillicons.dev)
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RUNE0013&theme=gruvbox" alt="Profile Details" />
+</p>
 
+<p align="center">
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RUNE0013&theme=gruvbox" alt="GitHub Stats" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RUNE0013&theme=gruvbox" alt="Languages" />
+</p>
 
-<h2>Contribution Snake</h2>
+<p align="center">
+  <img width="95%" src="https://streak-stats.demolab.com/?user=RUNE0013&theme=gruvbox&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<!-- Activity Graph -->
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RUNE0013&bg_color=282828&color=fabd2f&line=b8bb26&point=ebdbb2&area=true&area_color=b8bb26&hide_border=true" alt="GitHub Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=RUNE0013&theme=gruvbox&no-frame=true&column=6&margin-w=8" alt="GitHub Trophies" />
+</p>
+
+## 🐍 Snake
+
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
@@ -65,3 +87,9 @@
     src="https://raw.githubusercontent.com/RUNE0013/RUNE0013/main/img/snake.svg"
   />
 </picture>
+
+---
+
+<p align="center">
+  Thanks for visiting my profile!
+</p>

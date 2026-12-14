@@ -87,9 +87,3 @@
     src="https://raw.githubusercontent.com/RUNE0013/RUNE0013/main/img/snake.svg"
   />
 </picture>
-
----
-
-<p align="center">
-  Thanks for visiting my profile!
-</p>

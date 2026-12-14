@@ -2,10 +2,6 @@
 <!-- Header -->
 <h1 align="center">Hi there, I'm RUNE 👋</h1>
 
-<p align="center">
-  Student Engineer | Lua Learner
-</p>
-
 <!-- Badges -->
 <p align="center">
   <a href="https://github.com/RUNE0013">
